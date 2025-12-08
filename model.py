@@ -8,3 +8,10 @@ class TaskStage(Enum):
     SYNTHESIS = "synthesis"
 
 class AgentRole(Enum):
+    """Represents different agent roles in the system."""
+    PLANNER = "planner"
+    RESEARCHER = "researcher"
+    ANALYST = "analyst"
+    VALIDATOR = "validator"
+    SYNTHESIZER = "synthesizer"
+    CUSTOM = "custom"
